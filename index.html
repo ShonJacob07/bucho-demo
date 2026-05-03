@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUCHO — A Smokehouse Built for Meat Lovers</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">BUCHO</div>
+    <button class="nav__hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks" role="navigation">
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Find Us</a></li>
+    </ul>
+    <div class="nav__backdrop" id="navBackdrop"></div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1800&q=95" alt="Smoked brisket at Bucho" class="hero__bg-img" />
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__grain" aria-hidden="true"></div>
+
+    <div class="hero__side-text" aria-hidden="true">
+      <span>Kozhikode · Malabar Coast · Est. 2024</span>
+    </div>
+
+    <div class="hero__inner">
+
+      <p class="hero__eyebrow" data-animate="fade-up" style="--delay:0.1s">
+        <span class="hero__eyebrow-dash"></span>
+        Smokehouse &amp; Grill · Kozhikode
+      </p>
+
+      <!-- Multi-color BUCHO title -->
+      <h1 class="hero__title">
+        <span class="hero__title-letter" style="--li:0">B</span><span class="hero__title-letter" style="--li:1">U</span><span class="hero__title-letter" style="--li:2">C</span><span class="hero__title-letter" style="--li:3">H</span><span class="hero__title-letter" style="--li:4">O</span>
+      </h1>
+
+      <div class="hero__ornament" data-animate="fade-up" style="--delay:0.34s">
+        <span class="hero__orn-line"></span>
+        <span class="hero__orn-diamond"></span>
+        <span class="hero__orn-line hero__orn-line--r"></span>
+      </div>
+
+      <p class="hero__tagline" data-animate="fade-up" style="--delay:0.44s">
+        Carved in courage.<br/>Seasoned with struggle.<br/>Smoked in soul.
+      </p>
+
+      <p class="hero__offerings" data-animate="fade-up" style="--delay:0.52s">
+        Briskets &nbsp;·&nbsp; Ribs &nbsp;·&nbsp; Burgers &nbsp;·&nbsp; Smoked Plates
+      </p>
+
+      <div class="hero__cta" data-animate="fade-up" style="--delay:0.62s">
+        <a href="#menu" class="btn btn--fire">Explore the Menu</a>
+        <a href="#contact" class="btn btn--ghost">Find Us</a>
+      </div>
+
+    </div>
+
+    <div class="hero__scroll-cue" aria-hidden="true">
+      <div class="hero__scroll-track"><div class="hero__scroll-thumb"></div></div>
+      <span>scroll</span>
+    </div>
+
+  </section>
+
+  <!-- TICKER -->
+  <div class="smoke-divider">
+    <div class="smoke-bar">
+      <span>Open Daily</span><span class="dot">✦</span>
+      <span>4:00 PM – 12:30 AM</span><span class="dot">✦</span>
+      <span>Kozhikode</span><span class="dot">✦</span>
+      <span>Thiruvananthapuram</span><span class="dot">✦</span>
+      <span>Low &amp; Slow</span><span class="dot">✦</span>
+      <span>Malabar Coast</span><span class="dot">✦</span>
+      <span>Open Daily</span><span class="dot">✦</span>
+      <span>4:00 PM – 12:30 AM</span><span class="dot">✦</span>
+      <span>Kozhikode</span><span class="dot">✦</span>
+      <span>Thiruvananthapuram</span><span class="dot">✦</span>
+      <span>Low &amp; Slow</span><span class="dot">✦</span>
+      <span>Malabar Coast</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__visual">
+      <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=80" alt="Smoked brisket at Bucho" />
+      <div class="about__fire-tag">Est. Kozhikode</div>
+      <div class="about__img-accent"></div>
+    </div>
+    <div class="about__text">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="about__heading">Started with fire.<br/>Stayed for the meat.</h2>
+      <p>Bucho didn't start as a restaurant idea. It started as an obsession — four young men, a Michelin-trained chef who left London for a dream, a homemade smoker built from steel sheets and an old paint drum, and a single relentless question: <em>can Kerala have a real smokehouse?</em></p>
+      <p>After 26 attempts — and just as many failures — they cracked it. The perfect brisket: a bark that bites back, a centre that melts. That was the birth of Bucho.</p>
+      <p>Now we're at Vellayil, Kozhikode — right by the sea breeze of the Malabar coast — and in Thiruvananthapuram too. Because good smoke should travel.</p>
+      <div class="about__stats">
+        <div class="stat">
+          <span class="stat__num">4.8★</span>
+          <span class="stat__label">Google Rating</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">155+</span>
+          <span class="stat__label">Reviews</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">2</span>
+          <span class="stat__label">Locations</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu-section" id="menu">
+    <div class="menu-section__header">
+      <p class="section-eyebrow light">What We Do Best</p>
+      <h2>The Meatup Menu</h2>
+      <p class="menu-section__sub">Every plate is built from scratch. Smoked slow, served proud.</p>
+    </div>
+
+    <!-- Category: From the Smoke Pit -->
+    <div class="menu-category">
+      <div class="menu-category__label">
+        <span class="menu-cat-rule"></span>
+        <span class="menu-cat-title">From the Smoke Pit</span>
+        <span class="menu-cat-rule"></span>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=700&q=80" alt="Buchist Smoked Brisket" />
+            <span class="menu-card__badge">Signature</span>
+          </div>
+          <div class="menu-card__body">
+            <h3>Buchist Smoked Brisket</h3>
+            <p class="menu-card__smoke">16 hrs slow cooked</p>
+            <p>Our signature 160g prime cut brisket — paprika, shallot pickles, seasonal grilled veggies, and Buchist BBQ. The one that started it all.</p>
+            <span class="menu-card__tag">Must Try</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=600&q=80" alt="Rosemary Smoked Chicken Thighs" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Rosemary Smoked Chicken Thighs</h3>
+            <p class="menu-card__smoke">5 hrs slow cooked</p>
+            <p>Whole chicken leg with mash or fries, grilled veggies, mushroom sauce, and homemade pickles.</p>
+            <span class="menu-card__tag">Wood-Fired</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&q=80" alt="Smoky Beef Bolognaise" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Smoky Beef Bolognaise</h3>
+            <p>A classy rich meat sauce with pasta spaghetti and garlic bread. Smokehouse comfort at its finest.</p>
+            <span class="menu-card__tag">From the Pit</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Chicken and Mushroom Alfredo" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Chicken &amp; Mushroom Alfredo</h3>
+            <p>Smoky chicken with a rich mushroom cream sauce over pasta. A softer side of the smoke pit.</p>
+            <span class="menu-card__tag">Smoke Pit</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Category: Wraps & Burgers -->
+    <div class="menu-category">
+      <div class="menu-category__label">
+        <span class="menu-cat-rule"></span>
+        <span class="menu-cat-title">Wraps &amp; Burgers</span>
+        <span class="menu-cat-rule"></span>
+      </div>
+      <div class="menu-grid menu-grid--3">
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Brisket Burger" />
+            <span class="menu-card__badge">Fan Fav</span>
+          </div>
+          <div class="menu-card__body">
+            <h3>Brisket Burger</h3>
+            <p>Smoked brisket, gherkins, tomatoes, lettuce, garlic chilli mayo, mushroom sauce — served with paprika fries and Buchist BBQ.</p>
+            <span class="menu-card__tag">Bestseller</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&q=80" alt="Brisket Tortilla Wraps" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Brisket Tortilla Wraps</h3>
+            <p>Our signature juicy brisket wrapped in tortilla bread with gherkins and French fries. Handheld heaven.</p>
+            <span class="menu-card__tag">Street Style</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=600&q=80" alt="Mexican Chicken Quesadillas" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Mexican Chicken Quesadillas</h3>
+            <p>Mexican street food with French fries or potato wedges and avocado salsa. Light and punchy.</p>
+            <span class="menu-card__tag">Street Style</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=600&q=80" alt="Grilled Chicken Mozzarella Burger" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Grilled Chicken Mozzarella Burger</h3>
+            <p>Caramelized onion, fresh tomatoes, jalapeños, iceberg — with paprika fries and house dip.</p>
+            <span class="menu-card__tag">Grill</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Creamy Beef Bolognaise" />
+          </div>
+          <div class="menu-card__body">
+            <h3>Creamy Beef Bolognaise</h3>
+            <p>Spaghetti, macaroni, or penne — your call. Creamy parmesan, smoky beef. Proper comfort food.</p>
+            <span class="menu-card__tag">Hot Range</span>
+          </div>
+        </div>
+
+        <div class="menu-card menu-card--cta">
+          <div class="menu-card__cta-inner">
+            <div class="menu-card__cta-ornament"></div>
+            <h3>Open daily<br/>4 PM – 12:30 AM</h3>
+            <p>Come in. Sit down. Order heavy. We'll take care of the rest.</p>
+            <a href="#contact" class="btn btn--primary">Find Us</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="gallery__header">
+      <p class="section-eyebrow light">From the Pit</p>
+      <h2>Real Food. Real Fire.</h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--tall">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=700&q=80" alt="Grilled meat close up" />
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Food platter" />
+      </div>
+      <div class="gallery__item">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Restaurant ambience" />
+      </div>
+      <div class="gallery__item gallery__item--wide">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80" alt="Restaurant interior" />
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="reviews__header">
+      <p class="section-eyebrow">What People Say</p>
+      <h2>The Word on Bucho</h2>
+    </div>
+
+    <!-- Desktop grid — 3 columns, visible only on desktop -->
+    <div class="reviews__grid">
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"The beef brisket is honestly one of the best things I've eaten in Kerala. That crust, that smoke — it hits different every single time."</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">A</div>
+          <div><strong>Arjun M.</strong><span>Kozhikode</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Came for the brisket burger on a friend's recommendation. Left wondering why I hadn't been here sooner. It's genuinely on another level."</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">F</div>
+          <div><strong>Fathima R.</strong><span>Calicut Beach area</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Late night Kozhikode hunger crisis solved. The smoked chicken wings were juicy and packed with flavour. The vibe after dark is really something too."</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">R</div>
+          <div><strong>Rahul S.</strong><span>Thiruvananthapuram</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Brought my whole family and everyone left happy — even those who don't eat beef. The sides are spot on and the staff genuinely cares about your experience."</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">S</div>
+          <div><strong>Sneha K.</strong><span>Kozhikode</span></div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-card__stars">★★★★★</div>
+        <p>"Tempura prawns were a surprise — light, fresh, beautiful. A great way to start before diving into the heavier smoked plates. Go hungry."</p>
+        <div class="review-card__author">
+          <div class="review-card__avatar">N</div>
+          <div><strong>Nidhin P.</strong><span>Regular at Vellayil</span></div>
+        </div>
+      </div>
+      <div class="review-card review-card--rating">
+        <div class="review-rating-big">4.8</div>
+        <div class="review-rating-stars">★★★★★</div>
+        <p class="review-rating-label">Based on 155+ Google Reviews</p>
+        <a href="https://share.google/pZIoV05rlJ1nNgnND" target="_blank" class="btn btn--outline" style="margin-top:auto">Read on Google</a>
+      </div>
+    </div>
+
+    <!-- Mobile/Tablet carousel — hidden on desktop -->
+    <div class="reviews__carousel-wrap">
+      <div class="reviews__track" id="reviewsTrack">
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"The beef brisket is honestly one of the best things I've eaten in Kerala. That crust, that smoke — it hits different every single time."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">A</div>
+            <div><strong>Arjun M.</strong><span>Kozhikode</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Came for the brisket burger on a friend's recommendation. Left wondering why I hadn't been here sooner. It's genuinely on another level."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">F</div>
+            <div><strong>Fathima R.</strong><span>Calicut Beach area</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Late night Kozhikode hunger crisis solved. The smoked chicken wings were juicy and packed with flavour. The vibe after dark is really something too."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">R</div>
+            <div><strong>Rahul S.</strong><span>Thiruvananthapuram</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Brought my whole family and everyone left happy — even those who don't eat beef. The sides are spot on and the staff genuinely cares."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">S</div>
+            <div><strong>Sneha K.</strong><span>Kozhikode</span></div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-card__stars">★★★★★</div>
+          <p>"Tempura prawns were a surprise — light, fresh, beautiful. A great way to start before diving into the heavier smoked plates. Go hungry."</p>
+          <div class="review-card__author">
+            <div class="review-card__avatar">N</div>
+            <div><strong>Nidhin P.</strong><span>Regular at Vellayil</span></div>
+          </div>
+        </div>
+        <div class="review-card review-card--rating">
+          <div class="review-rating-big">4.8</div>
+          <div class="review-rating-stars">★★★★★</div>
+          <p class="review-rating-label">Based on 155+ Google Reviews</p>
+          <a href="https://share.google/pZIoV05rlJ1nNgnND" target="_blank" class="btn btn--outline" style="margin-top:1rem">Read on Google</a>
+        </div>
+      </div>
+
+      <!-- Swipe hint + dots -->
+      <div class="reviews__carousel-footer">
+        <p class="reviews__swipe-hint">
+          <span class="reviews__swipe-arrow">←</span>
+          Swipe to read more
+          <span class="reviews__swipe-arrow">→</span>
+        </p>
+        <div class="reviews__dots" id="reviewsDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__header">
+      <p class="section-eyebrow light">Find Us</p>
+      <h2>Two Cities. One Fire.</h2>
+    </div>
+    <div class="contact__cards">
+
+      <div class="location-card">
+        <div class="location-card__img">
+          <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=700&q=80" alt="Kozhikode location" />
+          <div class="location-card__city">Kozhikode</div>
+        </div>
+        <div class="location-card__body">
+          <div class="location-card__info">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Vellayil, Near Lions Park, Calicut Beach, Kozhikode – 673032</span>
+          </div>
+          <div class="location-card__info">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Open Daily · 4:00 PM – 12:30 AM</span>
+          </div>
+          <div class="location-card__actions">
+            <a href="https://share.google/TK32wxzFIcxEIkvSR" target="_blank" class="btn btn--outline">Get Directions</a>
+            <a href="https://wa.me/91XXXXXXXXXX" class="btn btn--primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="location-card">
+        <div class="location-card__img">
+          <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=700&q=80" alt="Thiruvananthapuram location" />
+          <div class="location-card__city">Thiruvananthapuram</div>
+        </div>
+        <div class="location-card__body">
+          <div class="location-card__info">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Thiruvananthapuram, Kerala</span>
+          </div>
+          <div class="location-card__info">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Open Daily · 4:00 PM – 12:30 AM</span>
+          </div>
+          <div class="location-card__actions">
+            <a href="#" class="btn btn--outline">Get Directions</a>
+            <a href="https://wa.me/91XXXXXXXXXX" class="btn btn--primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__logo">BUCHO</div>
+        <p>A smokehouse built for meat lovers.<br/>Kozhikode · Thiruvananthapuram</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/bucho_meat/" target="_blank" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <h4>Navigate</h4>
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Find Us</a>
+      </div>
+      <div class="footer__hours">
+        <h4>Hours</h4>
+        <p>Monday – Sunday</p>
+        <p>4:00 PM – 12:30 AM</p>
+        <p class="footer__note">Open all week, every week.</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2025 Bucho. All rights reserved.</span>
+      <span class="footer__credit">Built with <a href="#" target="_blank">Auvrai</a></span>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/91XXXXXXXXXX" class="wa-float" id="waFloat" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Reserve a Table</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
